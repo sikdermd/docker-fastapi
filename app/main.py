@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get("/")
 def read_root():
-    return { "msg": "Hello!", "v": "0.1" }
+    return {"message": "Hello from my FastAPI on Render!"}
 
 
 @app.get("/items/{id}")
